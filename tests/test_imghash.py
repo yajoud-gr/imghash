@@ -6,11 +6,11 @@ IMAGES = {
     BASE
     / pathlib.Path(
         "1Mcolors.jpg"
-    ): "16a5c92428a0bd214ddd9e735c8c97481466d954406fb2904bfd38f60a9c817a",
+    ): "d5a6050684d6684da3c7fb6cf5e67c1af68285b31823f058302218058c2b2b5b",
     BASE
     / pathlib.Path(
         "1Mcolors-float.jpg"
-    ): "1280312d6bd343eed006e2c55f9c59e0bd9c11f7208c8f5c9c4744a586e27f9c",
+    ): "72e969430e7e4221fb3121a958bf76300420e60e5801a910d381996640dfdead",
     BASE
     / pathlib.Path(
         "transparent.png"

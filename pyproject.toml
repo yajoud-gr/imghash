@@ -13,13 +13,13 @@ public = "true"
 imghash = "imghash:main"
 
 [tool.poetry.dependencies]
-python = "^3.6"
-Pillow = ">2,<9"
+python = ">=3.9,<4.0"
+Pillow = ">=10,<12"
 
 [tool.poetry.dev-dependencies]
 cpa = "==0.4.1"
-mypy = "==0.782"
-black = "==19.10b0"
+mypy = "^1.11.2"
+black = "^24.10.0"
 pylint = "==2.5.3"
 pytest = "^5.4.3"
 
